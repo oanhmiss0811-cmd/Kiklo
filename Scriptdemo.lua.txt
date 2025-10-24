@@ -1,0 +1,318 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "con bạc",
+         Animation = "tiktok: con bạc"
+         },
+        Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "http://www.roblox.com/asset/?id=97970795311082",
+       Size = {60, 60},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Tab
+     local Tab1o = MakeTab({Name = "emoter15"})
+     local Tab2o = MakeTab({Name = "forsaken"})
+     local Tab3o = MakeTab({Name = "plant vs brainrot"})
+     local Tab4o = MakeTab({Name = "tsb"})
+     local Tab5o = MakeTab({Name = "steal a brainrot"})
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "emoter15",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/7yd7/Hub/refs/heads/Branch/GUIS/Emotes.lua"))()
+  end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "bobby",
+    Callback = function()
+	  loadstring(game:HttpGet("https://rawscripts.net/raw/Forsaken-B0bby-hub-30755"))()
+  end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "saryn",
+    Callback = function()
+	  loadstring(game:HttpGet("https://rawscripts.net/raw/Forsaken-Saryn-Hub-40752"))()
+  end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "hutao",
+    Callback = function()
+	  loadstring(game:HttpGet("https://pastebin.com/raw/M1JTpck1"))()
+  end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "ns",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/OhhMyGehlee/sak/refs/heads/main/for"))()
+  end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "fartsaken",
+    Callback = function()
+	  if getgenv then
+    getgenv().DebugNotifications = "false"
+    getgenv().TrackMePlease = "true"
+end
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ivannetta/ShitScripts/main/forsaken.lua"))()
+
+--the system key is present
+  end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "snt",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/Snowt69/SNT-HUB/refs/heads/main/Forsaken"))()
+  end
+  })
+  
+  AddButton(Tab3o, {
+     Name = "bluex",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))()
+  end
+  })
+  
+  AddButton(Tab3o, {
+     Name = "speed",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+  end
+  })
+  
+  AddButton(Tab3o, {
+     Name = "space",
+    Callback = function()
+	  loadstring(game:HttpGet('https://raw.githubusercontent.com/ago106/SpaceHub/refs/heads/main/loader.lua'))()
+  end
+  })
+  
+  AddButton(Tab3o, {
+     Name = "omg",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/Omgshit/Scripts/main/MainLoader.lua"))()
+  end
+  })
+  
+  AddButton(Tab3o, {
+     Name = "nat",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/dy1zn4t/NatHub/refs/heads/main/loader"))();
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "deadlyhub",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/MIYKOtuff/Tuff/refs/heads/main/deadlyHub.txt"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "anythinghub",
+    Callback = function()
+	  loadstring(game:HttpGet("https://pastebin.com/raw/ZXyZNtd5"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "ebhubr",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/r3k33551-bot/Acortador-de-scripts/refs/heads/main/EBHUBR%20V7%20(2).txt"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "vexon",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/DiosDi/VexonHub/refs/heads/main/VexonHub"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "void tp",
+    Callback = function()
+	  loadstring(game:HttpGet("https://pastebin.com/raw/ULbbFsyE"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "shaders",
+    Callback = function()
+	  loadstring(game:HttpGet('https://raw.githubusercontent.com/MIYKOtuff/Tuff/refs/heads/main/Simple%20Shaders%20by%20MIYKO.txt'))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "yqantg",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/yqantg-pixel/Find/refs/heads/main/Protected_3334988263341522.lua.txt"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "kade hub",
+    Callback = function()
+	  getgenv().DisableWarning = true
+loadstring(game:HttpGet("https://raw.githubusercontent.com/skibiditoiletfan2007/KadeHubRepository/main/Latest.lua"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "basic emote",
+    Callback = function()
+	  getgenv().GuiKeybind = "T" --keybind here
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Cyborg883/EmoteGui/refs/heads/main/Protected_4900496055951847.lua"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "extra slots emote",
+    Callback = function()
+	  local Players = cloneref(game:GetService('Players'))
+local lplr = Players.LocalPlayer
+
+
+lplr:SetAttribute('ExtraSlots', true)
+lplr:SetAttribute('VIPServer', true)
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "tech hub",
+    Callback = function()
+	  loadstring("\108\111\97\100\115\116\114\105\110\103\40\103\97\109\101\58\72\116\116\112\71\101\116\40\34\104\116\116\112\115\58\47\47\114\97\119\46\103\105\116\104\117\98\117\115\101\114\99\111\110\116\101\110\116\46\99\111\109\47\75\105\101\116\98\97\47\75\105\101\116\98\97\47\114\101\102\115\47\104\101\97\100\115\47\109\97\105\110\47\77\121\37\50\48\103\117\105\37\50\48\105\110\116\114\111\34\41\41\40\41")()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "color changer",
+    Callback = function()
+	  local player = game.Players.LocalPlayer
+local c3 = Color3.fromHex("FF00F3") 
+local connections = {}
+
+local function hawk_tuah(pe)
+
+    if pe:IsA("ParticleEmitter") or pe:IsA("Trail") then
+        pe.Color = ColorSequence.new(c3)
+        if not pe.LightEmission then
+            pe.LightEmission = 1 
+        end
+
+    elseif pe:IsA("Decal") then
+        pe.Color3 = Color3.new(c3.R + 0.33, c3.G + 0.33, c3.B + 0.33)
+
+    elseif pe:IsA("Light") then
+        pe.Color = c3
+    end
+end
+
+local function rizz(char)
+   
+    local weapons = {
+        "#KATANAWEAPON",
+        "#NinjaKATANA",
+        "#BATWEAPON"
+    }
+    
+    for _, weaponName in ipairs(weapons) do
+        local weapon = char:FindFirstChild(weaponName)
+        if weapon then
+            for _, pe in weapon:GetDescendants() do
+                hawk_tuah(pe)
+            end
+            table.insert(connections, weapon.DescendantAdded:Connect(hawk_tuah))
+        end
+    end
+
+ 
+    for _, pe in char:GetDescendants() do
+        hawk_tuah(pe)
+    end
+
+    table.insert(connections, char.DescendantAdded:Connect(hawk_tuah))
+end
+
+local function onPlayerAdded(player)
+    if player:IsA("Model") then
+        rizz(player)
+    else
+        rizz(player.Character or player.CharacterAdded:Wait())
+        table.insert(connections, player.CharacterAdded:Connect(rizz))
+    end
+end
+
+
+onPlayerAdded(player)
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "minhnhat",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/minhnhatdepzai8-cloud/Fps-Boost-V1/refs/heads/main/MinhNhat%20HUB.txt"))()
+  end
+  })
+  
+  AddButton(Tab5o, {
+     Name = "lenon hub",
+    Callback = function()
+	  loadstring(game:HttpGet("https://gist.githubusercontent.com/UCT-hub/0b31dc24d45627debd851561726bc824/raw/b1efcbb6a6f64d106a03362b44dc88f91acaa335/LENONNHUBVIP", true))()
+  end
+  })
+  
+  AddButton(Tab5o, {
+     Name = "kurd hub",
+    Callback = function()
+	  loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Kurd-Hub-29484"))()
+  end
+  })
+  
+  AddButton(Tab5o, {
+     Name = "admin panel",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/collectorhenfi-wq/Hendarscriptt/refs/heads/main/SPAWNER%F0%9F%A4%91.txt"))()
+  end
+  })
+  
+  AddButton(Tab5o, {
+     Name = "svv sab",
+    Callback = function()
+	  loadstring(game:HttpGet("https://gist.githubusercontent.com/Tesker-103/ed48b3ae8120b0c040584b661cbda063/raw/210408b3f107dc740a4c9b832bfa647f92aa25d1/FreePrivateServerGUI"))()
+  end
+  })
+  
+  AddButton(Tab5o, {
+     Name = "moon hub",
+    Callback = function()
+	  loadstring(game:HttpGet("https://pastebin.com/raw/JPQa3tza", true))()
+  end
+  })
